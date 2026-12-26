@@ -1,0 +1,1107 @@
+{
+  "title": "AB-100 answer quality audit (initial review)",
+  "disclaimer": "Source answers are community content, not official Microsoft answer keys. The audit identifies provisional corrections and warnings. Supported means checked for technical plausibility, not independently certified as an official exam answer. Image questions remain unvalidated until visually reviewed.",
+  "last_review": "2026-10-28",
+  "stats": {
+    "image_review_required": 30,
+    "provisionally_consistent": 30,
+    "supported": 29,
+    "documentation_reviewed_image_unverified": 1,
+    "source_image_verified": 2,
+    "caution": 26,
+    "recommended_change": 1,
+    "question_flawed": 1
+  },
+  "audit": [
+    {
+      "question_id": 1,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 2,
+      "source_answer": "A",
+      "proposed_answer": "A",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "The Cloud Adoption Framework guides migration to Azure/cloud, unlike implementation-specific Power Platform assets.",
+      "source_url": null
+    },
+    {
+      "question_id": 3,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Business-friendly display names align with terminology; no need to create replacement fields.",
+      "source_url": null
+    },
+    {
+      "question_id": 4,
+      "source_answer": null,
+      "proposed_answer": {
+        "Agent1": "Natural Language Understanding (NLU)",
+        "Agent2": "Natural Language Understanding Plus (NLU+)"
+      },
+      "review_status": "documentation_reviewed_image_unverified",
+      "confidence": "medium",
+      "reason": "Classic orchestration simple short topic phrases use NLU. Dynamics 365 Contact Center voice channel aligns with NLU+ for voice optimization. Repository answer PNG has not been visually checked.",
+      "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/nlu-overview"
+    },
+    {
+      "question_id": 5,
+      "source_answer": "D",
+      "proposed_answer": "D",
+      "review_status": "supported",
+      "confidence": "high",
+      "reason": "Microsoft Learn explicitly says files (PDF, RTF, Word) can be uploaded as knowledge for finance and operations Copilot without adding new topics; other source types generally require custom topics.",
+      "source_url": "https://learn.microsoft.com/en-us/dynamics365/fin-ops-core/dev-itpro/copilot/extend-copilot-generative-help"
+    },
+    {
+      "question_id": 6,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "supported",
+      "confidence": "high",
+      "reason": "Microsoft Learn documents Power Platform connectors as callable agent tools/actions that wrap APIs and invoke external services.",
+      "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/microsoft-copilot-extend-action-connector"
+    },
+    {
+      "question_id": 7,
+      "source_answer": null,
+      "proposed_answer": [
+        "Define standardized prompt templates.",
+        "Store prompts in a Git repository."
+      ],
+      "review_status": "source_image_verified",
+      "confidence": "high",
+      "reason": "Both selections match the original answer-area image6.png. Standardized templates ensure consistency; Git repository supports change history and version control.",
+      "source_url": "https://learn.microsoft.com/en-us/azure/ai-foundry/how-to/develop/prompt-flow"
+    },
+    {
+      "question_id": 8,
+      "source_answer": null,
+      "proposed_answer": {
+        "improve_performance": "Move to a multi-agent architecture",
+        "improve_accuracy": "Add a grounding data source"
+      },
+      "review_status": "source_image_verified",
+      "confidence": "high",
+      "reason": "Directly checked original source answer image8.png. Multi-agent performance gain depends on orchestration and implementation, not guaranteed.",
+      "source_url": null
+    },
+    {
+      "question_id": 9,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "A human analyst remains the final decision maker for fraud escalations.",
+      "source_url": null
+    },
+    {
+      "question_id": 10,
+      "source_answer": "A",
+      "proposed_answer": "A",
+      "review_status": "supported",
+      "confidence": "high",
+      "reason": "Azure AI Search indexes content from multiple sources and is usable for retrieval/grounding in Copilot Studio. Predictive analytics itself requires a separate model and isn't performed by Search alone.",
+      "source_url": "https://learn.microsoft.com/en-us/azure/search/search-features-list"
+    },
+    {
+      "question_id": 11,
+      "source_answer": "D",
+      "proposed_answer": "D",
+      "review_status": "supported",
+      "confidence": "high",
+      "reason": "Dataverse offers centrally managed structured data, shared across Power Apps and Copilot Studio with knowledge-source integration and permission control.",
+      "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/knowledge-add-dataverse"
+    },
+    {
+      "question_id": 12,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "supported",
+      "confidence": "high",
+      "reason": "Microsoft AI Business School describes three horizons for AI investments, matching a portfolio balancing immediate and longer-term innovation.",
+      "source_url": "https://msblogs.thesourcemediaassets.com/sites/171/2021/01/AI-Business-School_Podcast_Ep4_Transcript.pdf"
+    },
+    {
+      "question_id": 13,
+      "source_answer": "A",
+      "proposed_answer": "A",
+      "review_status": "supported",
+      "confidence": "high",
+      "reason": "Dataverse centralizes structured Power Platform business data and provides Copilot Studio knowledge grounding, with access control and governance across Power Platform. Purview complements governance.",
+      "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/knowledge-add-dataverse"
+    },
+    {
+      "question_id": 14,
+      "source_answer": "D",
+      "proposed_answer": "D",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Cost identification is important for ROAI but a baseline of existing business costs and performance may need to come first. Wording is ambiguous.",
+      "source_url": null
+    },
+    {
+      "question_id": 15,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 16,
+      "source_answer": "D",
+      "proposed_answer": "D",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Cross-region movement requires applicable consent, region and tenant policy checks; simply enabling cross-region data movement may not be sufficient.",
+      "source_url": null
+    },
+    {
+      "question_id": 17,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 18,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 19,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Use a managed solution when deploying to production.",
+      "source_url": null
+    },
+    {
+      "question_id": 20,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Improve inaccurate grounding by first cleaning and validating the data source.",
+      "source_url": null
+    },
+    {
+      "question_id": 21,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Connectors enable Copilot Studio to interact with heterogeneous enterprise sources.",
+      "source_url": null
+    },
+    {
+      "question_id": 22,
+      "source_answer": "D",
+      "proposed_answer": "D",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "ROAI compares costs and realized value rather than only break-even.",
+      "source_url": null
+    },
+    {
+      "question_id": 23,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Semantic-model endorsement increases discoverability/trust; whether it directly makes it an AI grounding source depends on the particular Microsoft Copilot integration.",
+      "source_url": null
+    },
+    {
+      "question_id": 24,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 25,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Bias review is a data quality/responsible-AI preparation step.",
+      "source_url": null
+    },
+    {
+      "question_id": 26,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Business value toolkit helps frame benefits and business outcomes.",
+      "source_url": null
+    },
+    {
+      "question_id": 27,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 28,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "The TCO calculator is the closest listed option, but for estimating anticipated Azure service spend the Azure Pricing Calculator is normally recommended; the options are weak.",
+      "source_url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/pricing-calculator"
+    },
+    {
+      "question_id": 29,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 30,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 31,
+      "source_answer": "AC",
+      "proposed_answer": "AC",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "The source selects model and orchestration choice; inspect full case study for the CFO's requested session outcome measure and agent metrics.",
+      "source_url": null
+    },
+    {
+      "question_id": 32,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Generative orchestration is plausible but the source requirement may involve different capabilities; needs full case-study verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 33,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Data bias review is directly relevant before customer-sentiment analytics.",
+      "source_url": null
+    },
+    {
+      "question_id": 34,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Azure Pricing Calculator is designed to estimate anticipated Azure costs.",
+      "source_url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/pricing-calculator"
+    },
+    {
+      "question_id": 35,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Cost Management + Billing principally analyzes existing usage and spend, rather than pricing a proposed new deployment; the correct tool for forward estimates is absent.",
+      "source_url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/pricing-calculator"
+    },
+    {
+      "question_id": 36,
+      "source_answer": "D",
+      "proposed_answer": "D",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Azure Pricing Calculator estimates future Azure charges.",
+      "source_url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/pricing-calculator"
+    },
+    {
+      "question_id": 37,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Azure Pricing Calculator estimates future Azure charges.",
+      "source_url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/pricing-calculator"
+    },
+    {
+      "question_id": 38,
+      "source_answer": "D",
+      "proposed_answer": "D",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Cost Management + Billing is mainly for incurred spend and forecasts based on usage; Azure Pricing Calculator is preferable for predeployment estimation but is missing from these options.",
+      "source_url": "https://learn.microsoft.com/en-us/azure/cost-management-billing/costs/pricing-calculator"
+    },
+    {
+      "question_id": 39,
+      "source_answer": "A",
+      "proposed_answer": "A",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Missing/inconsistent records should be cleaned before model use.",
+      "source_url": null
+    },
+    {
+      "question_id": 40,
+      "source_answer": "D",
+      "proposed_answer": "D",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Application Insights supports detailed Copilot Studio agent telemetry.",
+      "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/telemetry-overview"
+    },
+    {
+      "question_id": 41,
+      "source_answer": "A",
+      "proposed_answer": "A",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Built-in analytics reports general agent performance; for comprehensive cross-channel telemetry Application Insights may be more appropriate depending on meaning.",
+      "source_url": null
+    },
+    {
+      "question_id": 42,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Application Insights provides telemetry through supported instrumentation.",
+      "source_url": null
+    },
+    {
+      "question_id": 43,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Log Analytics can query collected telemetry, but requires configured ingestion; not a drop-in telemetry instrumentation tool.",
+      "source_url": null
+    },
+    {
+      "question_id": 44,
+      "source_answer": "A",
+      "proposed_answer": "A",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Data bias can distort customer sentiment analysis.",
+      "source_url": null
+    },
+    {
+      "question_id": 45,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "A voice agent/template matches hands-free conversational scenarios in the lengthy case study.",
+      "source_url": null
+    },
+    {
+      "question_id": 46,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Copilot email assist speeds Dynamics 365 Sales prospect communication.",
+      "source_url": null
+    },
+    {
+      "question_id": 47,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 48,
+      "source_answer": "D",
+      "proposed_answer": "D",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Microsoft Graph provides scoped context for Microsoft 365 data-grounded experiences; access permissions still apply.",
+      "source_url": null
+    },
+    {
+      "question_id": 49,
+      "source_answer": "D",
+      "proposed_answer": "D",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Prebuilt accounts-payable capabilities, prerequisites and role names are version-sensitive; verify against the exact Dynamics 365 Finance release.",
+      "source_url": null
+    },
+    {
+      "question_id": 50,
+      "source_answer": "BE",
+      "proposed_answer": "BE",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Copilot Studio designs the bot escalation; the contact center engagement layer handles human handoff.",
+      "source_url": null
+    },
+    {
+      "question_id": 51,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 52,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 53,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 54,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Computer Use interacts with interfaces using clicks, typing, and screen reading.",
+      "source_url": null
+    },
+    {
+      "question_id": 55,
+      "source_answer": "E",
+      "proposed_answer": "E",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Escalate topic handles handoff to a live agent in Copilot Studio.",
+      "source_url": null
+    },
+    {
+      "question_id": 56,
+      "source_answer": "D",
+      "proposed_answer": "D",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Copilot Studio plus Power Automate orchestrates document extraction, data updates, and email with low-code components.",
+      "source_url": null
+    },
+    {
+      "question_id": 57,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 58,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 59,
+      "source_answer": "A",
+      "proposed_answer": "A",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Copilot for Sales is designed for CRM-context assistance in Outlook and meeting preparation.",
+      "source_url": null
+    },
+    {
+      "question_id": 60,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Classic Dataverse workflows do not supply native generative email summarization and meeting preparation.",
+      "source_url": null
+    },
+    {
+      "question_id": 61,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "A generic agent template alone does not guarantee the specified specialized Sales/CRM assistance.",
+      "source_url": null
+    },
+    {
+      "question_id": 62,
+      "source_answer": "D",
+      "proposed_answer": "D",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "A custom connector is added as a solution component to support ALM.",
+      "source_url": null
+    },
+    {
+      "question_id": 63,
+      "source_answer": "A",
+      "proposed_answer": "A",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Computer Use is more adaptable to changing UIs than rigid recorded interactions, subject to reliability limitations.",
+      "source_url": null
+    },
+    {
+      "question_id": 64,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Copilot Studio and AI Builder support low-code document processing and workflow actions.",
+      "source_url": null
+    },
+    {
+      "question_id": 65,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "A custom connector can securely call the REST API through configured authentication.",
+      "source_url": null
+    },
+    {
+      "question_id": 66,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 67,
+      "source_answer": "EF",
+      "proposed_answer": "EF",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Field Service Copilot + mobile app are plausible, but capability licensing and naming are version-sensitive.",
+      "source_url": null
+    },
+    {
+      "question_id": 68,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "MCP supports discoverable tools at runtime.",
+      "source_url": null
+    },
+    {
+      "question_id": 69,
+      "source_answer": "A",
+      "proposed_answer": "A",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Adding summary fields can customize some Copilot summaries; verify product support in Dynamics 365 Sales version.",
+      "source_url": null
+    },
+    {
+      "question_id": 70,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Power Automate triggering alone is not the specified opportunity-summary customization mechanism.",
+      "source_url": null
+    },
+    {
+      "question_id": 71,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "AI Builder lead scoring is not a mechanism to customize Sales Copilot summary generation.",
+      "source_url": null
+    },
+    {
+      "question_id": 72,
+      "source_answer": "A",
+      "proposed_answer": "A",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Agent management may be the intended prebuilt agent selection capability; needs full case study and current Dynamics 365 coverage.",
+      "source_url": null
+    },
+    {
+      "question_id": 73,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 74,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Adding a widget changes the interface placement, not the summary's underlying contents.",
+      "source_url": null
+    },
+    {
+      "question_id": 75,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Application Insights captures telemetry but sensitive identifiers and conversation/audit recording must respect configuration and privacy requirements; not necessarily complete governance alone.",
+      "source_url": null
+    },
+    {
+      "question_id": 76,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 77,
+      "source_answer": "D",
+      "proposed_answer": "D",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Analytics demonstrates adoption but ROI signoff also needs baseline costs and realized business benefits; consider the exact requirement.",
+      "source_url": null
+    },
+    {
+      "question_id": 78,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Connect Copilot Studio to Microsoft Foundry to invoke an appropriate model/tool.",
+      "source_url": null
+    },
+    {
+      "question_id": 79,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Power Platform solutions package app, agent, Dataverse and flow components for ALM.",
+      "source_url": null
+    },
+    {
+      "question_id": 80,
+      "source_answer": "AD",
+      "proposed_answer": "AD",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Purview addresses data protection/compliance; Defender addresses threat protection.",
+      "source_url": null
+    },
+    {
+      "question_id": 81,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Domain relevance evaluates meaningfulness for the target business reporting task.",
+      "source_url": null
+    },
+    {
+      "question_id": 82,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Azure Policy can enforce approved regions and assess compliance.",
+      "source_url": null
+    },
+    {
+      "question_id": 83,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Solution components and ALM pipelines promote connectors consistently.",
+      "source_url": null
+    },
+    {
+      "question_id": 84,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 85,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 86,
+      "source_answer": "CD",
+      "proposed_answer": "CD",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Power Platform pipelines and solutions support repeatable agent release.",
+      "source_url": null
+    },
+    {
+      "question_id": 87,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 88,
+      "source_answer": "A",
+      "proposed_answer": "A",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Model registry is sensible for model versions; versioning the full system may be necessary for assessing deployment impact.",
+      "source_url": null
+    },
+    {
+      "question_id": 89,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 90,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 91,
+      "source_answer": "CE",
+      "proposed_answer": "CE",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Source selects topic usage/low resolution and generated-answer quality; check availability of exact metrics in the Analytics tab.",
+      "source_url": null
+    },
+    {
+      "question_id": 92,
+      "source_answer": "AE",
+      "proposed_answer": "AE",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Blob versioning and associations with fine-tuning jobs are plausible; validate approved dataset snapshot/version pinning.",
+      "source_url": null
+    },
+    {
+      "question_id": 93,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 94,
+      "source_answer": "E",
+      "proposed_answer": "E",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Purview governs and audits data access; actual model configuration change auditing may also require Azure Activity logs/Azure Policy, so the question conflates scopes.",
+      "source_url": null
+    },
+    {
+      "question_id": 95,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 96,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 97,
+      "source_answer": "A",
+      "proposed_answer": "A",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Track task outcomes and accuracy, supplemented by test scripts and operational metrics.",
+      "source_url": null
+    },
+    {
+      "question_id": 98,
+      "source_answer": "A",
+      "proposed_answer": "A",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Application Insights provides deep telemetry.",
+      "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/telemetry-overview"
+    },
+    {
+      "question_id": 99,
+      "source_answer": "AD",
+      "proposed_answer": "AD",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Case resolution time and employee productivity are directly measurable business benefits.",
+      "source_url": null
+    },
+    {
+      "question_id": 100,
+      "source_answer": "A",
+      "proposed_answer": "C",
+      "review_status": "recommended_change",
+      "confidence": "medium",
+      "reason": "Constraining the amount of retrieved content placed into prompts directly reduces input tokens; the source answer A (chunking) can help but alone does not ensure less context is sent. Preserve relevant ranked passages.",
+      "source_url": "https://learn.microsoft.com/azure/ai-studio/concepts/retrieval-augmented-generation"
+    },
+    {
+      "question_id": 101,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 102,
+      "source_answer": "D",
+      "proposed_answer": "D",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Copilot Studio Analytics exposes resolution and escalation rates.",
+      "source_url": null
+    },
+    {
+      "question_id": 103,
+      "source_answer": "D",
+      "proposed_answer": "D",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "AI-assisted quality evaluator is plausible for GPT-as-judge but exact categories and scores depend on Microsoft Foundry's current evaluation taxonomy.",
+      "source_url": null
+    },
+    {
+      "question_id": 104,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 105,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Foundry evaluation/observability helps assess quality, but an actual release gate still needs a CI/CD pipeline check before deploying.",
+      "source_url": null
+    },
+    {
+      "question_id": 106,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Power Platform data policies govern connector use and data movement.",
+      "source_url": null
+    },
+    {
+      "question_id": 107,
+      "source_answer": "CD",
+      "proposed_answer": "CD",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Clear instructions and iterative prompt evaluation are established prompt practices.",
+      "source_url": null
+    },
+    {
+      "question_id": 108,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 109,
+      "source_answer": "AE",
+      "proposed_answer": "AE",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Bundle agents and connectors in solutions and deploy managed solutions to production.",
+      "source_url": null
+    },
+    {
+      "question_id": 110,
+      "source_answer": "A",
+      "proposed_answer": "A",
+      "review_status": "supported",
+      "confidence": "medium",
+      "reason": "Application Insights can collect comprehensive agent telemetry.",
+      "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/telemetry-overview"
+    },
+    {
+      "question_id": 111,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "System instructions can mitigate output bias at runtime, but not necessarily underlying data/model bias; may need broader evaluations and dataset remediation.",
+      "source_url": null
+    },
+    {
+      "question_id": 112,
+      "source_answer": "D",
+      "proposed_answer": null,
+      "review_status": "question_flawed",
+      "confidence": "low",
+      "reason": "Source says D (move the canvas app to Microsoft-managed-key environment), but this changes its encryption/security context, contradicting the 'must NOT modify' requirement. Microsoft now documents Copilot Studio CMK support. No provided choice clearly satisfies all conditions.",
+      "source_url": "https://learn.microsoft.com/en-us/microsoft-copilot-studio/admin-customer-managed-keys"
+    },
+    {
+      "question_id": 113,
+      "source_answer": "CE",
+      "proposed_answer": "CE",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Power Platform solution + X++ model is plausible only if the full case study spans Power Platform and finance-and-operations customizations.",
+      "source_url": null
+    },
+    {
+      "question_id": 114,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 115,
+      "source_answer": "D",
+      "proposed_answer": "D",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Responsible AI dashboard supports reliability/fairness assessment in some ML workloads; confirm product fit for the custom agent in the case study.",
+      "source_url": null
+    },
+    {
+      "question_id": 116,
+      "source_answer": null,
+      "proposed_answer": null,
+      "review_status": "image_review_required",
+      "confidence": "unassessed",
+      "reason": "The answer is embedded in an image. Do not treat the text-only extraction as verification.",
+      "source_url": null
+    },
+    {
+      "question_id": 117,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "GitHub Copilot is primarily a software development coding assistant, not a minimal-build business analytics agent.",
+      "source_url": null
+    },
+    {
+      "question_id": 118,
+      "source_answer": "B",
+      "proposed_answer": "B",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Security Copilot is focused on security operations, not general customer demographic analysis.",
+      "source_url": null
+    },
+    {
+      "question_id": 119,
+      "source_answer": "A",
+      "proposed_answer": "A",
+      "review_status": "provisionally_consistent",
+      "confidence": "medium",
+      "reason": "Copilot Studio supports low-code conversational agents and performance analytics.",
+      "source_url": null
+    },
+    {
+      "question_id": 120,
+      "source_answer": "C",
+      "proposed_answer": "C",
+      "review_status": "caution",
+      "confidence": "low",
+      "reason": "Log Analytics analyzes centralized logs but is not itself instrumentation; Application Insights is often preferred for detailed agent telemetry.",
+      "source_url": null
+    }
+  ],
+  "description": "Conceptual review of all 87 non-image question answers, with reasoned corrections/warnings, plus 33 image answer questions requiring visual interpretation. This is not a fully Microsoft-documentation-verified answer key."
+}

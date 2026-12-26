@@ -1,0 +1,1256 @@
+{
+  "description": "AB-100 quiz progress tracked from ChatGPT study sessions. Correctness uses reviewed key; source answers are not official Microsoft certification answers.",
+  "attempts": [
+    {
+      "question_id": 2,
+      "selected_answer": "A",
+      "graded_answer": "A",
+      "correct": true,
+      "audit_status": "provisionally_consistent",
+      "attempted_on": "2026-10-28",
+      "session": "learning-mode-1"
+    },
+    {
+      "question_id": 3,
+      "selected_answer": "B",
+      "graded_answer": "B",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-28",
+      "session": "learning-mode-1"
+    },
+    {
+      "question_id": 4,
+      "selected_answer": {
+        "Agent1": "Azure Language in Foundry Tools",
+        "Agent2": "Natural Language Understanding (NLU)"
+      },
+      "graded_answer": {
+        "Agent1": "Natural Language Understanding (NLU)",
+        "Agent2": "Natural Language Understanding Plus (NLU+)"
+      },
+      "correct": false,
+      "audit_status": "documentation_reviewed_image_unverified",
+      "attempted_on": "2026-10-28",
+      "session": "learning-mode-1",
+      "note": "Both selections differ from Microsoft Learn-based recommendation; exact source PNG has not been directly inspected."
+    },
+    {
+      "question_id": 5,
+      "selected_answer": "D",
+      "graded_answer": "D",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-28",
+      "session": "learning-mode-1",
+      "note": "Verified against Microsoft Learn: add knowledge to generative help and guidance with Copilot."
+    },
+    {
+      "question_id": 6,
+      "selected_answer": "B",
+      "graded_answer": "B",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1"
+    },
+    {
+      "question_id": 7,
+      "selected_answer": [
+        "Define standardized prompt templates.",
+        "Store prompts in a Git repository."
+      ],
+      "graded_answer": [
+        "Define standardized prompt templates.",
+        "Store prompts in a Git repository."
+      ],
+      "correct": true,
+      "audit_status": "source_image_verified",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1"
+    },
+    {
+      "question_id": 8,
+      "selected_answer": {
+        "incomplete_results": "Add a grounding data source",
+        "domain_specific_reasoning": "Add a grounding data source",
+        "slow_response_times": "Move to a multi-agent architecture"
+      },
+      "graded_answer": {
+        "improve_performance": "Move to a multi-agent architecture",
+        "improve_accuracy": "Add a grounding data source"
+      },
+      "correct": true,
+      "audit_status": "source_image_verified",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original drag-drop only contains two answer slots (performance, accuracy). Both correct."
+    },
+    {
+      "question_id": 9,
+      "selected_answer": "C",
+      "graded_answer": "C",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Risk-scoring task agent keeps the human analyst responsible for consequential fraud decisions."
+    },
+    {
+      "question_id": 10,
+      "selected_answer": "A",
+      "graded_answer": "A",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1"
+    },
+    {
+      "question_id": 11,
+      "selected_answer": "D",
+      "graded_answer": "D",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Dataverse as shared organizational data platform for Power Apps and Copilot Studio"
+    },
+    {
+      "question_id": 12,
+      "selected_answer": "B",
+      "graded_answer": "B",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1"
+    },
+    {
+      "question_id": 13,
+      "selected_answer": "A",
+      "graded_answer": "A",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1"
+    },
+    {
+      "question_id": 14,
+      "selected_answer": "D",
+      "graded_answer": "D",
+      "correct": true,
+      "audit_status": "caution",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Matches source key, but the question's 'first' wording is ambiguous: Microsoft guidance also prioritizes baseline business metrics and KPIs."
+    },
+    {
+      "question_id": 15,
+      "selected_answer": {
+        "data_exchange": "Integration",
+        "user_workflows": "User acceptance"
+      },
+      "graded_answer": {
+        "data_exchange": "Integration",
+        "user_workflows": "User acceptance"
+      },
+      "correct": true,
+      "audit_status": "source_image_verified",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1"
+    },
+    {
+      "question_id": 16,
+      "selected_answer": "D",
+      "graded_answer": "D",
+      "correct": true,
+      "audit_status": "caution",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Matches source answer. Microsoft Learn confirms region movement consent may be required; enabling is not sufficient without applicable organization and connector policy checks."
+    },
+    {
+      "question_id": 2,
+      "selected_answer": "A",
+      "graded_answer": "A",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "review-repeat-q2",
+      "note": "Repeat attempt; reviewed against answer audit and Microsoft Cloud Adoption Framework guidance. Earlier attempt retained."
+    },
+    {
+      "question_id": 17,
+      "selected_answer": {
+        "vague_prompt": "Rewrite the prompt with clear and task-specific instructions.",
+        "knowledge_prompt": "Use responses with only reference sources and limit the response scope."
+      },
+      "graded_answer": {
+        "vague_prompt": "Rewrite the prompt with clear and task-specific instructions.",
+        "knowledge_prompt": "Use responses with only reference sources and limit the response scope."
+      },
+      "correct": true,
+      "audit_status": "source_image_verified",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original image41 question options and image42 marked answer visually verified."
+    },
+    {
+      "question_id": 18,
+      "selected_answer": {
+        "prompt_validation": "Exclude domain-specific terminology from the prompts.",
+        "metrics": "Response relevance and accuracy"
+      },
+      "graded_answer": {
+        "prompt_validation": "Use prompts that have varied phrasing.",
+        "metrics": "Response relevance and accuracy"
+      },
+      "correct": false,
+      "points_earned": 1,
+      "points_possible": 2,
+      "audit_status": "source_image_verified",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original image44.png shows varied phrasing and response relevance/accuracy; first selection incorrect, second correct."
+    },
+    {
+      "question_id": 19,
+      "selected_answer": "C",
+      "graded_answer": "C",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Microsoft Learn confirms Copilot Studio agents can move environments through solutions; managed solutions preferred for production ALM."
+    },
+    {
+      "question_id": 20,
+      "selected_answer": "D",
+      "graded_answer": "B",
+      "correct": false,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Source data quality is the root issue; example user inputs do not cleanse Dataverse grounding data."
+    },
+    {
+      "question_id": 21,
+      "selected_answer": "A",
+      "graded_answer": "C",
+      "correct": false,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Model router selects models, whereas Power Platform connectors connect external enterprise data sources."
+    },
+    {
+      "question_id": 22,
+      "selected_answer": "D",
+      "graded_answer": "D",
+      "correct": true,
+      "audit_status": "provisionally_consistent",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Reviewed against Microsoft AB-100 study guide: ROI criteria include TCO and build/buy/extend alternatives."
+    },
+    {
+      "question_id": 23,
+      "selected_answer": "C",
+      "graded_answer": "C",
+      "correct": true,
+      "audit_status": "question_flawed",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Matches source key; Microsoft Learn confirms endorsement alone does not configure AI grounding or grant access. Question technically flawed."
+    },
+    {
+      "question_id": 24,
+      "selected_answer": {
+        "fulfillment_shipping": "Autonomous",
+        "historical_analysis_replenishment": "Task"
+      },
+      "graded_answer": {
+        "fulfillment_shipping": "Autonomous",
+        "historical_analysis_replenishment": "Autonomous"
+      },
+      "correct": false,
+      "points_earned": 1,
+      "points_possible": 2,
+      "audit_status": "source_image_verified",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original answer image46.png marks Autonomous for both. The second requirement is somewhat ambiguous if only analysis, rather than automated replenishment, is intended."
+    },
+    {
+      "question_id": 25,
+      "selected_answer": "B",
+      "graded_answer": "B",
+      "correct": true,
+      "audit_status": "provisionally_consistent",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Source B aligns with Microsoft Responsible AI recommendations to check biased and unrepresentative datasets."
+    },
+    {
+      "question_id": 26,
+      "selected_answer": "C",
+      "graded_answer": "C",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Microsoft Learn business value measurement guidance explicitly pairs solution metadata/telemetry with Business value toolkit for broad/scale use; legacy CoE Starter Kit is no longer actively maintained."
+    },
+    {
+      "question_id": 27,
+      "selected_answer": {
+        "Agent1": "Microsoft Foundry",
+        "Agent2": "Copilot in Power Apps"
+      },
+      "graded_answer": {
+        "Agent1": "Microsoft Copilot Studio",
+        "Agent2": "Microsoft Copilot Studio"
+      },
+      "correct": false,
+      "points_earned": 0,
+      "points_possible": 2,
+      "audit_status": "source_image_verified_with_technical_caveat",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original answer image48.png circles Copilot Studio for both; Semantic Kernel requirement makes Foundry a defensible Agent1 choice. Canvas app custom Copilot integration deprecated for new apps Feb 2 2026."
+    },
+    {
+      "question_id": 28,
+      "selected_answer": "C",
+      "graded_answer": "C",
+      "correct": true,
+      "audit_status": "question_flawed",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Matches exam-bank key. Microsoft recommends Azure Pricing Calculator for new Azure AI workloads; TCO Calculator is primarily for on-premises-to-Azure comparisons. Correct tool absent from options."
+    },
+    {
+      "question_id": 29,
+      "selected_answer": {
+        "centralized_workspace": "Microsoft Dataverse",
+        "short_overviews": "Azure OpenAI"
+      },
+      "graded_answer": {
+        "centralized_workspace": "Azure OpenAI Foundry",
+        "short_overviews": "An AI Builder prebuilt model"
+      },
+      "correct": false,
+      "points_earned": 0,
+      "points_possible": 2,
+      "audit_status": "source_image_verified_with_technical_caveat",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original answer image50.png marks Azure OpenAI Foundry and AI Builder prebuilt model. Product naming is non-standard, and AI Builder prebuilt prompt is potentially more specific for summarization."
+    },
+    {
+      "question_id": 30,
+      "selected_answer": {
+        "overdue_vendor_invoices": "The Account Reconciliation agent",
+        "review_payment_history": "Collections coordinator summary"
+      },
+      "graded_answer": {
+        "overdue_vendor_invoices": "The Account Reconciliation agent",
+        "review_payment_history": "Collections coordinator summary"
+      },
+      "correct": true,
+      "points_earned": 2,
+      "points_possible": 2,
+      "audit_status": "source_image_verified",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Direct comparison with question image51.png and circled answer image52.png."
+    },
+    {
+      "question_id": 31,
+      "selected_answer": "BD",
+      "graded_answer": "AC",
+      "correct": false,
+      "points_earned": 0,
+      "points_possible": 2,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "GPT model and orchestration are cost-influencing design components in Microsoft Copilot Studio agent usage estimation. Estimator predicts credits, not actual historical ROI."
+    },
+    {
+      "question_id": 32,
+      "selected_answer": "C",
+      "graded_answer": "C",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Microsoft Learn confirms generative orchestration selects topics/connected agents by descriptions, in contrast to classic trigger phrases."
+    },
+    {
+      "question_id": 33,
+      "selected_answer": "C",
+      "graded_answer": "C",
+      "correct": true,
+      "audit_status": "provisionally_consistent",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Matches audit; supported by Microsoft guidance on fairness, biased data and input data validation."
+    },
+    {
+      "question_id": 34,
+      "selected_answer": "A",
+      "graded_answer": "C",
+      "correct": false,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Azure Pricing Calculator estimates cost of prospective services; Azure TCO Calculator compares on-premises vs cloud migration costs. Q28 has same stem but different options."
+    },
+    {
+      "question_id": 35,
+      "selected_answer": "C",
+      "graded_answer": "C",
+      "correct": true,
+      "audit_status": "question_flawed",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Source-key C. Microsoft Learn: Cost Management forecasts existing usage; Azure Pricing Calculator better for anticipated new AI deployment, but not offered."
+    },
+    {
+      "question_id": 36,
+      "selected_answer": "D",
+      "graded_answer": "D",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Azure Pricing Calculator estimates future cost from anticipated consumption, per Microsoft Learn."
+    },
+    {
+      "question_id": 37,
+      "selected_answer": "B",
+      "graded_answer": "B",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Azure Pricing Calculator estimates costs based on anticipated resource usage, Microsoft Learn."
+    },
+    {
+      "question_id": 38,
+      "selected_answer": "D",
+      "graded_answer": "D",
+      "correct": true,
+      "audit_status": "question_flawed",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Matches source key. Microsoft Learn: Azure Pricing Calculator is appropriate for estimating planned new Azure AI workload costs; Cost Management + Billing forecasts historical existing spend. Preferred option is absent."
+    },
+    {
+      "question_id": 39,
+      "selected_answer": "A",
+      "graded_answer": "A",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Microsoft Learn identifies missing, mismatched or invalid input values as data quality issues; cleansing is appropriate."
+    },
+    {
+      "question_id": 40,
+      "selected_answer": "D",
+      "graded_answer": "D",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Microsoft Learn documents Copilot Studio telemetry export to Application Insights, including agent-level and preview environment-level telemetry."
+    },
+    {
+      "question_id": 41,
+      "selected_answer": "A",
+      "graded_answer": "A",
+      "correct": true,
+      "audit_status": "caution",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Matches source. Copilot Studio Monitor (previously Analytics) shows usage and effectiveness; Application Insights better for detailed telemetry and cross-agent observability."
+    },
+    {
+      "question_id": 42,
+      "selected_answer": "C",
+      "graded_answer": "C",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Microsoft Learn confirms Application Insights as Copilot Studio agent telemetry integration; environment-level telemetry is preview."
+    },
+    {
+      "question_id": 43,
+      "selected_answer": "A",
+      "graded_answer": "C",
+      "correct": false,
+      "audit_status": "caution",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Source key C Log Analytics. Technically ambiguous: Log Analytics queries ingested telemetry; Copilot Studio Analytics monitors agent KPIs, and Application Insights is documented telemetry collection integration. User A is defensible for performance insights."
+    },
+    {
+      "question_id": 44,
+      "selected_answer": "A",
+      "graded_answer": "A",
+      "correct": true,
+      "audit_status": "provisionally_consistent",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Answer matches the audit; addressing biased customer feedback improves sentiment analysis."
+    },
+    {
+      "question_id": 45,
+      "selected_answer": "A",
+      "graded_answer": "C",
+      "correct": false,
+      "audit_status": "provisionally_consistent",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Case requires hands-free headset spoken conversational interaction and low-code agent; Copilot Studio voice is appropriate, not IT Helpdesk template. Voice deployment channel needs validation."
+    },
+    {
+      "question_id": 46,
+      "selected_answer": "A",
+      "graded_answer": "B",
+      "correct": false,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Copilot email assist drafts prospect emails in Dynamics 365 Sales; Azure AI Search retrieves indexed information."
+    },
+    {
+      "question_id": 47,
+      "selected_answer": {
+        "For AI agent creation": "Microsoft Copilot Studio",
+        "For unexpected AI agent actions": "a Fallback topic"
+      },
+      "graded_answer": {
+        "For AI agent creation": "Microsoft Copilot Studio",
+        "For unexpected AI agent actions": "a Fallback topic"
+      },
+      "points_earned": 2,
+      "points_possible": 2,
+      "correct": true,
+      "audit_status": "source_image_verified",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original image10.png confirms both selections. Microsoft Learn describes fallback for unrecognized intent and escalation after two prompts."
+    },
+    {
+      "question_id": 48,
+      "selected_answer": "C",
+      "graded_answer": "D",
+      "correct": false,
+      "audit_status": "provisionally_consistent",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Microsoft 365 Copilot grounds SharePoint/Teams organizational context via Microsoft Graph with existing access controls; no custom SharePoint crawler required. Narrow site selection may require knowledge source configuration."
+    },
+    {
+      "question_id": 49,
+      "selected_answer": "A",
+      "graded_answer": "D",
+      "correct": false,
+      "audit_status": "caution",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Microsoft Learn confirms Finance and Operations AI security role for Copilot in Dynamics 365 Finance, though the specified prebuilt accounts-payable invoice-processing feature is unclear."
+    },
+    {
+      "question_id": 50,
+      "selected_answer": [
+        "C",
+        "E"
+      ],
+      "graded_answer": [
+        "B",
+        "E"
+      ],
+      "points_earned": 1,
+      "points_possible": 2,
+      "correct": false,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Copilot Studio configures escalation and Transfer conversation; customer engagement hub receives/routs live agent handoff. C is not required. Microsoft Learn advanced-hand-off."
+    },
+    {
+      "question_id": 51,
+      "selected_answer": {
+        "Provide AI-driven insights from customer orders": "AI Summaries with Copilot",
+        "Anticipate future product needs": "Generative insights for Demand planning"
+      },
+      "graded_answer": {
+        "Provide AI-driven insights from customer orders": "AI Summaries with Copilot",
+        "Anticipate future product needs": "Generative insights for Demand planning"
+      },
+      "points_earned": 2,
+      "points_possible": 2,
+      "correct": true,
+      "audit_status": "source_image_verified",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original image12.png verifies both answers; Microsoft Learn confirms order summaries and demand-planning capabilities."
+    },
+    {
+      "question_id": 52,
+      "selected_answer": {
+        "Enable the agent to answer questions about company policies": "From Copilot Studio, add SharePoint as a knowledge source.",
+        "Identify which departments and policies are connected": "Create a Microsoft Dataverse table for the departments."
+      },
+      "graded_answer": {
+        "Enable the agent to answer questions about company policies": "From Copilot Studio, add SharePoint as a knowledge source.",
+        "Identify which departments and policies are connected": "From Copilot Studio, configure the SharePoint tool."
+      },
+      "points_earned": 1,
+      "points_possible": 2,
+      "correct": false,
+      "audit_status": "source_image_verified_with_caveat",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original image14.png confirms both source answers. SharePoint knowledge supports PDF Q&A; SharePoint tool could access metadata but must configure appropriate operations. Metadata relation inference is underspecified."
+    },
+    {
+      "question_id": 53,
+      "selected_answer": {
+        "Supports interactive speech responses": "Copilot Studio voice features",
+        "Optimizes decision-making and the accuracy of responses": "A deep reasoning model"
+      },
+      "graded_answer": {
+        "Supports interactive speech responses": "Copilot Studio voice features",
+        "Optimizes decision-making and the accuracy of responses": "A deep reasoning model"
+      },
+      "points_earned": 2,
+      "points_possible": 2,
+      "correct": true,
+      "audit_status": "source_image_verified",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original image16.png explicitly shows both selections. Microsoft Learn corroborates Copilot Studio voice and preview deep reasoning capabilities."
+    },
+    {
+      "question_id": 54,
+      "selected_answer": "C",
+      "graded_answer": "C",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Microsoft Learn confirms Computer Use simulates GUI interaction via screen reading, mouse clicks, and typing; generative orchestration prerequisite."
+    },
+    {
+      "question_id": 55,
+      "selected_answer": "E",
+      "graded_answer": "E",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Escalate topic configures live-agent handoff. Transfer conversation node and an engagement hub are required."
+    },
+    {
+      "question_id": 56,
+      "selected_answer": "D",
+      "graded_answer": "D",
+      "correct": true,
+      "audit_status": "provisionally_consistent",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Low-code agent and workflow automation supported by Microsoft Learn."
+    },
+    {
+      "question_id": 57,
+      "selected_answer": {
+        "Custom knowledge sources": "Must be uploaded to the agent",
+        "AI general knowledge": "Must be enabled for the agent"
+      },
+      "graded_answer": {
+        "Custom knowledge sources": "Must be uploaded to the agent",
+        "AI general knowledge": "Must be enabled for the agent"
+      },
+      "points_earned": 2,
+      "points_possible": 2,
+      "correct": true,
+      "audit_status": "source_image_verified_with_caveat",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original image18 confirms 2/2 source answers. Microsoft Learn contradicts mandatory general knowledge for minimized hallucinations; warns it increases inaccurate content risk. Knowledge may be connected rather than uploaded."
+    },
+    {
+      "question_id": 58,
+      "selected_answer": {
+        "Define rules and constraints": "Agent flows",
+        "Automate a backend process": "Microsoft Power Automate cloud flow"
+      },
+      "graded_answer": {
+        "Define rules and constraints": "Conversation topics",
+        "Automate a backend process": "Microsoft Power Automate cloud flow"
+      },
+      "points_earned": 1,
+      "points_possible": 2,
+      "correct": false,
+      "audit_status": "source_image_verified_with_caveat",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original image20.png confirms topics plus Power Automate. Microsoft Learn: topics manage conversational flows; agent flows manage business processes. Agent instructions additionally define global constraints."
+    },
+    {
+      "question_id": 59,
+      "selected_answer": "A",
+      "graded_answer": "A",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Microsoft Learn confirms Sales agent (formerly Copilot for Sales) summarizes emails, drafts Outlook replies and prepares CRM-context meeting summaries."
+    },
+    {
+      "question_id": 60,
+      "selected_answer": "B",
+      "graded_answer": "B",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Classic Dataverse workflows automate predefined actions; they do not provide native CRM-grounded generative Outlook email and meeting assistance."
+    },
+    {
+      "question_id": 61,
+      "selected_answer": "A",
+      "graded_answer": "B",
+      "correct": false,
+      "audit_status": "provisionally_consistent",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Source answer B; generic template is not the specialized Sales agent."
+    },
+    {
+      "question_id": 62,
+      "selected_answer": "D",
+      "graded_answer": "D",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Microsoft Learn verifies solution-aware custom connectors and managed deployment across environments."
+    },
+    {
+      "question_id": 63,
+      "selected_answer": "D",
+      "graded_answer": "A",
+      "correct": false,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Computer Use visually adapts to changing web UI; agent flows automate defined business processes."
+    },
+    {
+      "question_id": 64,
+      "selected_answer": "A",
+      "graded_answer": "C",
+      "correct": false,
+      "audit_status": "provisionally_consistent",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Copilot Studio and AI Builder best fit low-code Teams invoice approvals. Document Intelligence and Logic Apps technically viable but Teams conversational workflow requires additional configuration."
+    },
+    {
+      "question_id": 65,
+      "selected_answer": "B",
+      "graded_answer": "B",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Custom connectors securely call REST APIs with configured authentication; direct REST API tools are another supported integration route."
+    },
+    {
+      "question_id": 66,
+      "selected_answer": {
+        "Unclear input": "A trigger phase",
+        "External processes": "A tool (connector)"
+      },
+      "graded_answer": {
+        "Unclear input": "The Fallback topic",
+        "External processes": "A tool (connector)"
+      },
+      "points_earned": 1,
+      "points_possible": 2,
+      "correct": false,
+      "audit_status": "source_image_verified",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original answer image confirms Fallback topic and tool connector."
+    },
+    {
+      "question_id": 67,
+      "selected_answer": [
+        "A",
+        "E"
+      ],
+      "graded_answer": [
+        "E",
+        "F"
+      ],
+      "points_earned": 1,
+      "points_possible": 2,
+      "correct": false,
+      "audit_status": "caution",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Microsoft Learn verifies Copilot in Field Service for work-order insights and Field Service mobile app for frontline visits. Mobile features depend on enablement and some are preview."
+    },
+    {
+      "question_id": 68,
+      "selected_answer": "B",
+      "graded_answer": "B",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Microsoft Learn: Foundry agents discover and invoke MCP server tools, and Foundry Toolbox tools can change without changing agent code. Server must be connected and authorized."
+    },
+    {
+      "question_id": 69,
+      "selected_answer": "B",
+      "graded_answer": "A",
+      "correct": false,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Microsoft Learn explicitly permits configuring additional opportunity summary fields in Copilot in Dynamics 365 Sales; newer Sales agent requires separate summary configuration."
+    },
+    {
+      "question_id": 70,
+      "selected_answer": "B",
+      "graded_answer": "B",
+      "correct": true,
+      "audit_status": "provisionally_consistent",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Power Automate flow triggers do not directly configure built-in opportunity summaries; summary fields and Sales agent AI instructions do."
+    },
+    {
+      "question_id": 71,
+      "selected_answer": "B",
+      "graded_answer": "B",
+      "correct": true,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Lead scoring does not configure opportunity Copilot summaries; use summary field configuration or Sales agent AI instructions."
+    },
+    {
+      "question_id": 72,
+      "selected_answer": "C",
+      "graded_answer": "A",
+      "correct": false,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Prebuilt agent selection uses Agent management."
+    },
+    {
+      "question_id": 73,
+      "selected_answer": {
+        "Expose data": "a custom connector",
+        "Add to agent": "a REST API"
+      },
+      "graded_answer": {
+        "Expose data": "a custom connector",
+        "Add to agent": "a tool"
+      },
+      "points_earned": 1,
+      "points_possible": 2,
+      "correct": false,
+      "audit_status": "source_image_verified",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original image56 indicates custom connector and tool. Copilot Studio can also connect directly to existing MCP servers."
+    },
+    {
+      "question_id": 74,
+      "selected_answer": "B",
+      "graded_answer": "B",
+      "correct": true,
+      "audit_status": "provisionally_consistent",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Widget placement changes where summaries appear, not generation or content; wording about presentation is ambiguous."
+    },
+    {
+      "question_id": 75,
+      "selected_answer": "D",
+      "graded_answer": "C",
+      "correct": false,
+      "audit_status": "caution",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Copilot Studio logs agent and conversation telemetry to Application Insights with optional user information; sensitive data logging requires governance."
+    },
+    {
+      "question_id": 76,
+      "selected_answer": {
+        "Tool": "Azure Resource Monitor (ARM)",
+        "Data": "the current cost to complete the tasks per instance"
+      },
+      "graded_answer": {
+        "Tool": "Microsoft Foundry",
+        "Data": "the current time to complete the task today per instance"
+      },
+      "points_earned": 0,
+      "points_possible": 2,
+      "correct": false,
+      "audit_status": "source_image_verified",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original answer image verified; documentation indicates alternative ROI tools."
+    },
+    {
+      "question_id": 77,
+      "selected_answer": "B",
+      "graded_answer": "D",
+      "correct": false,
+      "audit_status": "caution",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Copilot Studio Analytics measures agent adoption; Azure Cost Optimization workbook addresses resource spending. Adoption alone is not ROI."
+    },
+    {
+      "question_id": 78,
+      "selected_answer": "B",
+      "graded_answer": "B",
+      "correct": true,
+      "audit_status": "provisionally_consistent",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Foundry custom model can be connected for Copilot Studio prompt tool; distinct from connecting a Foundry agent."
+    },
+    {
+      "question_id": 79,
+      "selected_answer": "B",
+      "graded_answer": "C",
+      "correct": false,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Power Platform solutions package solution components and dependencies; Azure DevOps automates deployments."
+    },
+    {
+      "question_id": 80,
+      "selected_answer": [
+        "A",
+        "B"
+      ],
+      "graded_answer": [
+        "A",
+        "D"
+      ],
+      "points_earned": 1,
+      "points_possible": 2,
+      "correct": false,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Purview provides AI data governance; Defender provides agent threat detection. Azure AI Content Safety filters harmful content."
+    },
+    {
+      "question_id": 81,
+      "selected_answer": "B",
+      "graded_answer": "B",
+      "correct": true,
+      "audit_status": "provisionally_consistent",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Domain relevance assesses task-appropriate reporting output. Microsoft Foundry supports relevance, task completion and adherence evaluators."
+    },
+    {
+      "question_id": 82,
+      "selected_answer": "D",
+      "graded_answer": "B",
+      "correct": false,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Azure Policy enforces allowed Azure regions; Microsoft Purview is focused on data governance. Data movement needs additional service-specific checks."
+    },
+    {
+      "question_id": 83,
+      "selected_answer": "C",
+      "graded_answer": "B",
+      "correct": false,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Solutions and pipelines manage connectors; environment variables store configuration."
+    },
+    {
+      "question_id": 84,
+      "selected_answer": {
+        "Copilot Studio": "Use a Microsoft Power Platform deployment pipeline.",
+        "Microsoft Foundry": "Use an Azure DevOps pipeline."
+      },
+      "graded_answer": {
+        "Copilot Studio": "Use a Microsoft Power Platform deployment pipeline.",
+        "Microsoft Foundry": "Use a Bicep file."
+      },
+      "points_earned": 1,
+      "points_possible": 2,
+      "correct": false,
+      "audit_status": "source_image_verified_with_technical_caution",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original answer image marks Bicep; Azure DevOps CI/CD is also directly supported for unattended Foundry agent deployment, typically using Bicep for infrastructure."
+    },
+    {
+      "question_id": 85,
+      "selected_answer": {
+        "Provides effective and relevant responses": "Generated answer rate and quality",
+        "Provides conversational outcomes": "Satisfaction"
+      },
+      "graded_answer": {
+        "Provides effective and relevant responses": "Generated answer rate and quality",
+        "Provides conversational outcomes": "Satisfaction"
+      },
+      "points_earned": 2,
+      "points_possible": 2,
+      "correct": true,
+      "audit_status": "source_image_verified_with_technical_caution",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original answer screenshot confirms both selections. Satisfaction is CSAT; current Copilot Studio tracks resolved/escalated outcomes separately."
+    },
+    {
+      "question_id": 86,
+      "selected_answer": "CD",
+      "graded_answer": "CD",
+      "correct": true,
+      "points_earned": 2,
+      "points_possible": 2,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Matches GitHub audit and Microsoft Learn documentation for solutions and deployment pipelines."
+    },
+    {
+      "question_id": 87,
+      "selected_answer": {
+        "test_scenario": "Run task-based scenarios that involve both apps.",
+        "metric": "Track the successful completion of cross-app tasks."
+      },
+      "graded_answer": {
+        "test_scenario": "Run task-based scenarios that involve both apps.",
+        "metric": "Track the successful completion of cross-app tasks."
+      },
+      "correct": true,
+      "points_earned": 2,
+      "points_possible": 2,
+      "audit_status": "source_image_verified",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1"
+    },
+    {
+      "question_id": 88,
+      "selected_answer": "C",
+      "graded_answer": "A",
+      "correct": false,
+      "points_earned": 0,
+      "points_possible": 1,
+      "audit_status": "source_key_with_technical_caveat",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Source key and answer audit select central model registry A. C is defensible for broader AI system versioning, but a registry more directly preserves model versions and lineage."
+    },
+    {
+      "question_id": 89,
+      "selected_answer": {
+        "near_real_time_telemetry": "Application Insights",
+        "full_conversation_transcripts": "Log Analytics",
+        "usage_and_performance": "Log Analytics"
+      },
+      "graded_answer": {
+        "near_real_time_telemetry": "Application Insights",
+        "full_conversation_transcripts": "Microsoft Power Apps",
+        "usage_and_performance": "Copilot Studio"
+      },
+      "correct": false,
+      "points_earned": 1,
+      "points_possible": 3,
+      "audit_status": "source_image_verified_with_technical_caveat",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original marked image30.png confirms all three. Copilot Studio can also export session transcripts; full Dataverse transcript export is available through Power Apps. Log Analytics may query configured Azure Monitor telemetry but is not the native agent analytics/transcript export interface."
+    },
+    {
+      "question_id": 90,
+      "selected_answer": {
+        "validate_latest_changes": "Run tests against the production version of the agent.",
+        "validate_flow_orchestration": "Add the flow to the agent as a tool."
+      },
+      "graded_answer": {
+        "validate_latest_changes": "Run tests against the latest unpublished version of the agent.",
+        "validate_flow_orchestration": "Use the Power Automate for desktop console."
+      },
+      "correct": false,
+      "points_earned": 0,
+      "points_possible": 2,
+      "audit_status": "source_image_verified_question_flawed",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Screenshot image32.png marks unpublished version and desktop console. Desktop console only tests desktop flow independently, not orchestration. Microsoft Learn states desktop flows cannot currently be called by Copilot Studio agent flows, so source second answer is technically flawed."
+    },
+    {
+      "question_id": 91,
+      "selected_answer": "CE",
+      "graded_answer": "CE",
+      "correct": true,
+      "points_earned": 2,
+      "points_possible": 2,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1"
+    },
+    {
+      "question_id": 92,
+      "selected_answer": "AE",
+      "graded_answer": "AE",
+      "correct": true,
+      "points_earned": 2,
+      "points_possible": 2,
+      "audit_status": "supported_with_technical_caveat",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Matches source key and GitHub audit. Blob versioning preserves versions but not approvals; Foundry fine-tuning jobs require uploaded training file IDs rather than only a storage location."
+    },
+    {
+      "question_id": 93,
+      "selected_answer": {
+        "approved_region_enforcement": "Azure Policy",
+        "continuous_compliance_verification": "Microsoft Defender for Cloud"
+      },
+      "graded_answer": {
+        "approved_region_enforcement": "Azure Policy",
+        "continuous_compliance_verification": "Microsoft Purview"
+      },
+      "correct": false,
+      "points_earned": 1,
+      "points_possible": 2,
+      "audit_status": "source_image_verified_question_flawed",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original image34.png marks Azure Policy and Purview. Microsoft Learn confirms Defender for Cloud continuously assesses Azure resource compliance, while Purview Compliance Manager ingests Defender findings. User second selection technically defensible; source key questionable."
+    },
+    {
+      "question_id": 94,
+      "selected_answer": "E",
+      "graded_answer": "E",
+      "correct": true,
+      "points_earned": 1,
+      "points_possible": 1,
+      "audit_status": "source_key_with_technical_caveat",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Matches source and audit. Purview governs AI data access and use; Azure Monitor Activity Log handles many resource configuration changes, so question conflates scopes."
+    },
+    {
+      "question_id": 95,
+      "selected_answer": {
+        "grounding_data_access": "Microsoft Purview access policies",
+        "model_fine_tuning": "Azure Resource Manager (ARM) resource locks"
+      },
+      "graded_answer": {
+        "grounding_data_access": "Microsoft Purview access policies",
+        "model_fine_tuning": "Role-based access control (RBAC) in Microsoft Foundry"
+      },
+      "correct": false,
+      "points_earned": 1,
+      "points_possible": 2,
+      "audit_status": "source_image_verified",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original marked image36.png confirms both. Microsoft Learn: Fabric Purview protection can enforce access restrictions; Foundry RBAC governs fine-tuning permissions. ARM locks are control-plane resource protections, not role-specific authorization."
+    },
+    {
+      "question_id": 96,
+      "selected_answer": {
+        "unanswered_questions": "Generated answer rate and quality",
+        "abandoned_sessions": "Conversation outcomes"
+      },
+      "graded_answer": {
+        "unanswered_questions": "Generated answer rate and quality",
+        "abandoned_sessions": "Conversation outcomes"
+      },
+      "correct": true,
+      "points_earned": 2,
+      "points_possible": 2,
+      "audit_status": "source_image_verified",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Verified against original marked image38.png and Microsoft Copilot Studio Monitor analytics docs; unanswered questions and abandoned sessions are different metrics."
+    },
+    {
+      "question_id": 97,
+      "selected_answer": "A",
+      "graded_answer": "A",
+      "correct": true,
+      "points_earned": 1,
+      "points_possible": 1,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Matches source key and audit. Dashboards track outcomes; repeatable test scripts and evaluations assess quality. Resolution and deflection do not by themselves prove accuracy."
+    },
+    {
+      "question_id": 98,
+      "selected_answer": "A",
+      "graded_answer": "A",
+      "correct": true,
+      "points_earned": 1,
+      "points_possible": 1,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Matches GitHub answer audit and Microsoft Learn telemetry overview. Application Insights exports detailed Copilot Studio agent events; environment-level OpenTelemetry monitoring is preview. Native Monitor covers business outcomes."
+    },
+    {
+      "question_id": 99,
+      "selected_answer": "AD",
+      "graded_answer": "AD",
+      "correct": true,
+      "points_earned": 2,
+      "points_possible": 2,
+      "audit_status": "supported",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Matches GitHub answer audit. Microsoft Learn confirms reduced case handling time and employee productivity as operational ROI measures; baseline and attribution are essential."
+    },
+    {
+      "question_id": 100,
+      "selected_answer": "C",
+      "graded_answer": "C",
+      "source_answer": "A",
+      "correct": true,
+      "points_earned": 1,
+      "points_possible": 1,
+      "audit_status": "audit_corrected_source_key_conflict",
+      "attempted_on": "2026-10-29",
+      "session": "learning-mode-1",
+      "note": "Original GitHub source selects A (chunking), but GitHub answer-audit recommends C. Microsoft Learn Azure RAG guidance supports limiting high-relevance retrieved context/top-k to reduce actual prompt input tokens; chunking alone does not guarantee a smaller prompt. Requires retrieval/output configuration, not simply wording."
+    }
+  ],
+  "summary": {
+    "attempted": 100,
+    "correct": 62,
+    "incorrect": 38,
+    "next_question_id": 101,
+    "resume_question_id": 101
+  }
+}
